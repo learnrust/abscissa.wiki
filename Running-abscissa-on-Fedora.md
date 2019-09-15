@@ -56,3 +56,63 @@ rust-std-static-1.37.0-1.fc30.x86_64
 [me@fedora01t ~]$
 
 ```
+* Running test case
+```
+[me@fedora01t hello]$ cargo test
+    Updating crates.io index
+   Compiling proc-macro2 v0.4.30
+   Compiling proc-macro2 v1.0.3
+<snipped> 
+
+   Compiling toml v0.5.3
+   Compiling chrono v0.4.9
+   Compiling abscissa_core v0.3.0
+   Compiling hello v0.1.0 (/home/me/hello)
+    Finished dev [unoptimized + debuginfo] target(s) in 2m 01s
+     Running target/debug/deps/hello-ea669dcfa07a2481
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
+
+     Running target/debug/deps/hello-5bd47e79d3daee9d
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
+
+     Running target/debug/deps/acceptance-f2a1da824e8fa382
+
+running 5 tests
++ run: cargo run -- start
+    Finished dev [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/hello start`
+test start_no_args ... ok
++ run: cargo run -- start acceptance test
+    Finished dev [unoptimized + debuginfo] target(s) in 0.05s
+     Running `target/debug/hello start acceptance test`
+test start_with_args ... ok
++ run: cargo run -- -c /tmp/app-2019-09-15-233836.toml start acceptance test
+    Finished dev [unoptimized + debuginfo] target(s) in 0.05s
+     Running `target/debug/hello -c /tmp/app-2019-09-15-233836.toml start acceptance test`
++ run: cargo run -- -c /tmp/app-2019-09-15-233836-1.toml start
+test start_with_config_and_args ... ok
+    Finished dev [unoptimized + debuginfo] target(s) in 0.05s
+     Running `target/debug/hello -c /tmp/app-2019-09-15-233836-1.toml start`
++ run: cargo run -- version
+test start_with_config_no_args ... ok
+    Finished dev [unoptimized + debuginfo] target(s) in 0.06s
+     Running `target/debug/hello version`
+test version_no_args ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
+
+   Doc-tests hello
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
+
+[me@fedora01t hello]$
+
+```
