@@ -34,6 +34,11 @@ rust-std-static-1.37.0-1.fc30.x86_64
     PATH="$HOME/.local/bin:$HOME/bin:/home/me/.cargo/bin:$PATH"
 [me@fedora01t ~]$
 ```
+
+* Install abscissa
+```
+git clone https://github.com/iqlusioninc/abscissa/
+```
 * Create a new command line app called hello
 
 ```
