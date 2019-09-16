@@ -38,6 +38,7 @@ rust-std-static-1.37.0-1.fc30.x86_64
 * Install abscissa
 ```
 git clone https://github.com/iqlusioninc/abscissa/
+cargo install abscissa
 ```
 * Create a new command line app called hello
 
