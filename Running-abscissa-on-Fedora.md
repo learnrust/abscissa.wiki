@@ -56,6 +56,23 @@ git clone https://github.com/iqlusioninc/abscissa/
 [me@fedora01t abscissa]$
 
 ```
+* abscissa help
+```
+[me@fedora01t abscissa]$ abscissa
+abscissa 0.3.0
+Tony Arcieri <tony@iqlusion.io>
+Application microframework with support for command-line option parsing, configuration, error handling, logging, and terminal interactions. This crate contains a CLI utility for generating new applications.
+
+USAGE:
+    abscissa <SUBCOMMAND>
+
+SUBCOMMANDS:
+    help       show help for a command
+    new        create a new Abscissa application from a template
+    version    display version information
+[me@fedora01t abscissa]$
+
+```
 * Create a new command line app called hello
 
 ```
