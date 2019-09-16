@@ -167,6 +167,42 @@ SUBCOMMANDS:
 [me@fedora01t hello]$
 
 ```
+* test run hello
+```
+[me@fedora01t hello]$ cargo install --path . --force
+  Installing hello v0.1.0 (/home/me/hello)
+    Updating crates.io index
+   Compiling hello v0.1.0 (/home/me/hello)
+    Finished release [optimized] target(s) in 12.05s
+   Replacing /home/me/.cargo/bin/hello
+    Replaced package `hello v0.1.0 (/home/me/hello)` with `hello v0.1.0 (/home/me/hello)` (executable `hello`)
+[me@fedora01t hello]$ hello
+hello 0.1.0
+me at gmail.com
+
+USAGE:
+    hello <SUBCOMMAND>
+
+SUBCOMMANDS:
+    help       get usage information
+    start      start the application
+    version    display version information
+[me@fedora01t hello]$ hello help
+hello 0.1.0
+me at gmail.com
+
+USAGE:
+    hello <SUBCOMMAND>
+
+SUBCOMMANDS:
+    help       get usage information
+    start      start the application
+    version    display version information
+[me@fedora01t hello]$ hello start
+Hello, world!
+[me@fedora01t hello]$
+
+```
 * Running hello test case
 ```
 [me@fedora01t hello]$ cargo test
