@@ -41,7 +41,7 @@ rust-std-static-1.37.0-1.fc30.x86_64
 git clone https://github.com/iqlusioninc/abscissa/
 
 ```
-* Install the binary
+* Install the abscissa binary
 ```
 [me@fedora01t abscissa]$ cargo install abscissa  --force
 <snipped>
@@ -56,6 +56,7 @@ git clone https://github.com/iqlusioninc/abscissa/
 [me@fedora01t abscissa]$
 
 ```
+
 * abscissa help
 ```
 [me@fedora01t abscissa]$ abscissa
@@ -95,7 +96,72 @@ SUBCOMMANDS:
 [me@fedora01t ~]$
 
 ```
-* Running test case
+* Generate hello binary
+```
+[me@fedora01t hello]$ cargo install --path .
+  Installing hello v0.1.0 (/home/me/hello)
+    Updating crates.io index
+   Compiling proc-macro2 v0.4.30
+   Compiling proc-macro2 v1.0.3
+   Compiling unicode-xid v0.1.0
+   Compiling syn v0.15.44
+   Compiling unicode-xid v0.2.0
+   Compiling syn v1.0.5
+   Compiling autocfg v0.1.6
+   Compiling libc v0.2.62
+   Compiling cc v1.0.45
+   Compiling memchr v2.2.1
+   Compiling fnv v1.0.6
+   Compiling ident_case v1.0.1
+   Compiling strsim v0.7.0
+   Compiling failure_derive v0.1.5
+   Compiling serde v1.0.100
+   Compiling cfg-if v0.1.9
+   Compiling log v0.4.8
+   Compiling rustc-demangle v0.1.16
+   Compiling arc-swap v0.4.2
+   Compiling lazy_static v1.4.0
+   Compiling regex-syntax v0.6.12
+   Compiling semver-parser v0.7.0
+   Compiling zeroize v0.9.3
+   Compiling canonical-path v2.0.2
+   Compiling termcolor v1.0.5
+   Compiling num-traits v0.2.8
+   Compiling num-integer v0.1.41
+   Compiling generational-arena v0.2.2
+   Compiling thread_local v0.3.6
+   Compiling backtrace-sys v0.1.31
+   Compiling time v0.1.42
+   Compiling signal-hook-registry v1.1.1
+   Compiling wait-timeout v0.2.0
+   Compiling quote v0.6.13
+   Compiling quote v1.0.2
+   Compiling aho-corasick v0.7.6
+   Compiling signal-hook v0.1.10
+   Compiling backtrace v0.3.37
+   Compiling regex v1.3.1
+   Compiling serde_derive v1.0.100
+   Compiling darling_core v0.9.0
+   Compiling synstructure v0.10.2
+   Compiling gumdrop_derive v0.6.0
+   Compiling gumdrop v0.6.0
+   Compiling chrono v0.4.9
+   Compiling secrecy v0.2.2
+   Compiling toml v0.5.3
+   Compiling semver v0.9.0
+   Compiling darling_macro v0.9.0
+   Compiling failure v0.1.5
+   Compiling darling v0.9.0
+   Compiling abscissa_derive v0.3.0
+   Compiling abscissa_core v0.3.0
+   Compiling hello v0.1.0 (/home/me/hello)
+    Finished release [optimized] target(s) in 5m 37s
+  Installing /home/me/.cargo/bin/hello
+   Installed package `hello v0.1.0 (/home/me/hello)` (executable `hello`)
+[me@fedora01t hello]$
+
+```
+* Running hello test case
 ```
 [me@fedora01t hello]$ cargo test
     Updating crates.io index
