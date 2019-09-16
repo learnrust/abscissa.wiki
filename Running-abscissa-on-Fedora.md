@@ -96,6 +96,12 @@ SUBCOMMANDS:
 [me@fedora01t ~]$
 
 ```
+* Change authors to yourself as "me at gmail.com"
+```
+[me@fedora01t hello]$ perl -pi -e 's!authors = \[\]!authors = ["me at gmail.com"]!' Cargo.toml
+[me@fedora01t hello]$
+
+```
 * Generate hello binary
 ```
 [me@fedora01t hello]$ cargo install --path .
