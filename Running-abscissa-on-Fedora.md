@@ -35,10 +35,26 @@ rust-std-static-1.37.0-1.fc30.x86_64
 [me@fedora01t ~]$
 ```
 
-* Install abscissa
+* clone  abscissa source git repo via https protocol.
+
 ```
 git clone https://github.com/iqlusioninc/abscissa/
-cargo install abscissa
+
+```
+* Install the binary
+```
+[me@fedora01t abscissa]$ cargo install abscissa  --force
+<snipped>
+  Compiling gumdrop v0.6.0
+   Compiling failure v0.1.5
+   Compiling handlebars v2.0.2
+   Compiling abscissa_core v0.3.0
+   Compiling abscissa v0.3.0
+    Finished release [optimized] target(s) in 6m 35s
+   Replacing /home/me/.cargo/bin/abscissa
+    Replaced package `abscissa v0.3.0` with `abscissa v0.3.0` (executable `abscissa`)
+[me@fedora01t abscissa]$
+
 ```
 * Create a new command line app called hello
 
